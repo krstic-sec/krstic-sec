@@ -27,8 +27,8 @@ I spend my time breaking down protocols, hardening environments, writing clean J
 
 ### 📡 What's Currently on My Desk
 
-- 🔒 **Blue Team Foundations:** Sharpening SOC fundamentals, packet-level traffic analysis, and defensive operations.
-- 🌐 **Network Routing & Architecture:** Lab work centered on enterprise switching, VLAN segmentation, and routing protocols.
+- 🔒 **Blue Team Foundations:** Progressing through the **Cisco Junior Cybersecurity Analyst** career path, sharpening SOC fundamentals, and defensive operations.
+- 🌐 **Network Routing & Architecture:** Lab work in Packet Tracer focused on OSI/TCP-IP models, enterprise switching, VLAN segmentation, and routing protocols.
 - ☕ **Applied Java:** Writing clean OOP architectures, data structures, and terminal-driven utility engines.
 
 ---
